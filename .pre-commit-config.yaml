@@ -25,7 +25,7 @@ repos:
     args: [--fix=lf]
   - id: trailing-whitespace
 - repo: https://github.com/crate-ci/typos
-  rev: v1.52.2
+  rev: v1.53.0
   hooks:
   - id: typos
     args: [--force-exclude]
